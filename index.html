@@ -1,0 +1,2166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Summit Air & Heating | HVAC Services in Phoenix, AZ</title>
+    <meta name="description" content="Professional residential HVAC services in Phoenix, AZ. AC repair, installation, maintenance, heating repair & more. Local, reliable, and fast." />
+    <meta property="og:title" content="Summit Air & Heating | HVAC Services in Phoenix, AZ" />
+    <meta property="og:description" content="Professional residential HVAC services in Phoenix, AZ. AC repair, installation, maintenance, heating repair & more." />
+    <meta property="og:type" content="website" />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+
+    <style>
+        /* ========== RESET & BASE ========== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --color-primary: #0F2B45;
+            --color-primary-light: #1A3F60;
+            --color-secondary: #D4783C;
+            --color-secondary-hover: #C06A2E;
+            --color-accent: #F5A623;
+            --color-bg: #FAF8F5;
+            --color-bg-white: #FFFFFF;
+            --color-text: #1E2A3A;
+            --color-text-light: #5A6A7A;
+            --color-text-muted: #8A9AAB;
+            --color-border: #E8E3DC;
+            --color-shadow: rgba(15, 43, 69, 0.08);
+            --color-shadow-hover: rgba(15, 43, 69, 0.16);
+            --radius: 12px;
+            --radius-sm: 8px;
+            --radius-lg: 20px;
+            --transition: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --max-width: 1200px;
+            --header-height: 72px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            font-family: var(--font);
+            color: var(--color-text);
+            background: var(--color-bg);
+            line-height: 1.6;
+            padding-top: var(--header-height);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        ul {
+            list-style: none;
+        }
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ========== TYPOGRAPHY ========== */
+        h1,
+        h2,
+        h3,
+        h4,
+        h5 {
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+        h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+        }
+        h2 {
+            font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+            letter-spacing: -0.03em;
+        }
+        h3 {
+            font-size: clamp(1.2rem, 2vw, 1.5rem);
+        }
+        h4 {
+            font-size: 1.1rem;
+        }
+        .section-label {
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--color-secondary);
+            margin-bottom: 8px;
+            display: inline-block;
+        }
+        .section-title {
+            margin-bottom: 12px;
+        }
+        .section-sub {
+            font-size: 1.1rem;
+            color: var(--color-text-light);
+            max-width: 620px;
+            line-height: 1.7;
+        }
+        .text-center {
+            text-align: center;
+        }
+        .mx-auto {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ========== BUTTONS ========== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 32px;
+            font-family: var(--font);
+            font-size: 1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            line-height: 1.2;
+        }
+        .btn-primary {
+            background: var(--color-secondary);
+            color: #fff;
+        }
+        .btn-primary:hover {
+            background: var(--color-secondary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(212, 120, 60, 0.3);
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--color-text);
+            border: 2px solid var(--color-border);
+        }
+        .btn-outline:hover {
+            border-color: var(--color-primary);
+            background: var(--color-primary);
+            color: #fff;
+            transform: translateY(-2px);
+        }
+        .btn-white {
+            background: #fff;
+            color: var(--color-primary);
+        }
+        .btn-white:hover {
+            background: var(--color-bg);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+        }
+        .btn-block {
+            width: 100%;
+            justify-content: center;
+        }
+        .btn-sm {
+            padding: 10px 20px;
+            font-size: 0.9rem;
+        }
+
+        /* ========== HEADER ========== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(232, 227, 220, 0.4);
+            height: var(--header-height);
+            transition: var(--transition);
+        }
+        .header.scrolled {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+        }
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: var(--header-height);
+        }
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            letter-spacing: -0.02em;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-shrink: 0;
+        }
+        .logo span {
+            color: var(--color-secondary);
+        }
+        .logo-icon {
+            display: inline-block;
+            width: 28px;
+            height: 28px;
+            background: var(--color-secondary);
+            border-radius: 6px;
+            position: relative;
+            flex-shrink: 0;
+        }
+        .logo-icon::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 14px;
+            height: 14px;
+            background: #fff;
+            border-radius: 2px;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+        .nav a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--color-text);
+            transition: var(--transition);
+            position: relative;
+        }
+        .nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--color-secondary);
+            transition: var(--transition);
+        }
+        .nav a:hover::after,
+        .nav a.active::after {
+            width: 100%;
+        }
+        .nav a:hover {
+            color: var(--color-primary);
+        }
+        .nav-phone {
+            font-weight: 600;
+            color: var(--color-secondary) !important;
+            font-size: 1rem !important;
+        }
+        .nav-phone::after {
+            display: none !important;
+        }
+        .nav-phone:hover {
+            color: var(--color-secondary-hover) !important;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 4px;
+            background: none;
+            border: none;
+        }
+        .hamburger span {
+            display: block;
+            width: 26px;
+            height: 2.5px;
+            background: var(--color-primary);
+            border-radius: 2px;
+            transition: var(--transition);
+            transform-origin: center;
+        }
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        /* ========== HERO ========== */
+        .hero {
+            padding: 40px 0 60px;
+            background: var(--color-bg);
+            position: relative;
+            overflow: hidden;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            right: -10%;
+            width: 60%;
+            height: 140%;
+            background: radial-gradient(ellipse at 70% 50%, rgba(212, 120, 60, 0.06) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(212, 120, 60, 0.10);
+            color: var(--color-secondary);
+            padding: 6px 16px 6px 12px;
+            border-radius: 100px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            width: fit-content;
+            border: 1px solid rgba(212, 120, 60, 0.15);
+        }
+        .hero-badge .dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--color-secondary);
+            display: inline-block;
+            animation: pulse-dot 1.8s ease-in-out infinite;
+        }
+        @keyframes pulse-dot {
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.5;
+                transform: scale(0.8);
+            }
+        }
+
+        .hero h1 {
+            margin-bottom: 4px;
+        }
+        .hero h1 .highlight {
+            color: var(--color-secondary);
+        }
+        .hero p {
+            font-size: 1.15rem;
+            color: var(--color-text-light);
+            max-width: 480px;
+            line-height: 1.7;
+        }
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 8px;
+        }
+        .hero-phone {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--color-primary);
+        }
+        .hero-phone a {
+            color: var(--color-secondary);
+            font-size: 1.25rem;
+        }
+        .hero-phone a:hover {
+            color: var(--color-secondary-hover);
+        }
+
+        .hero-trust {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px 36px;
+            margin-top: 8px;
+            padding-top: 20px;
+            border-top: 1px solid var(--color-border);
+        }
+        .hero-trust-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--color-text);
+        }
+        .hero-trust-item .icon {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            color: var(--color-secondary);
+        }
+
+        .hero-image {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: 0 24px 60px rgba(15, 43, 69, 0.12);
+            background: #e8e3dc;
+            position: relative;
+            aspect-ratio: 4/3;
+        }
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .hero-image .overlay-tag {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(8px);
+            padding: 12px 20px;
+            border-radius: var(--radius-sm);
+            font-size: 0.85rem;
+            font-weight: 600;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .hero-image .overlay-tag .badge-pulse {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #4CAF50;
+            display: inline-block;
+            animation: pulse-dot 2s ease-in-out infinite;
+        }
+
+        /* ========== TRUST STRIP ========== */
+        .trust-strip {
+            padding: 40px 0;
+            background: var(--color-bg-white);
+            border-top: 1px solid var(--color-border);
+            border-bottom: 1px solid var(--color-border);
+        }
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+        .trust-item {
+            text-align: center;
+        }
+        .trust-item .icon-wrap {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 12px;
+            background: rgba(212, 120, 60, 0.08);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-secondary);
+        }
+        .trust-item h4 {
+            font-size: 0.95rem;
+            margin-bottom: 4px;
+        }
+        .trust-item p {
+            font-size: 0.85rem;
+            color: var(--color-text-light);
+            line-height: 1.5;
+            max-width: 220px;
+            margin: 0 auto;
+        }
+
+        /* ========== SERVICES ========== */
+        .services {
+            padding: 80px 0;
+            background: var(--color-bg);
+        }
+        .services-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .services-header .section-sub {
+            margin: 0 auto;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+        .service-card {
+            background: var(--color-bg-white);
+            border-radius: var(--radius);
+            padding: 28px 24px 24px;
+            box-shadow: 0 2px 12px var(--color-shadow);
+            transition: var(--transition);
+            border: 1px solid transparent;
+            display: flex;
+            flex-direction: column;
+        }
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 40px var(--color-shadow-hover);
+            border-color: rgba(212, 120, 60, 0.15);
+        }
+        .service-card .icon-wrap {
+            width: 48px;
+            height: 48px;
+            background: rgba(212, 120, 60, 0.08);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+            color: var(--color-secondary);
+            flex-shrink: 0;
+        }
+        .service-card h3 {
+            font-size: 1.05rem;
+            margin-bottom: 6px;
+        }
+        .service-card p {
+            font-size: 0.9rem;
+            color: var(--color-text-light);
+            line-height: 1.6;
+            margin-bottom: 16px;
+            flex: 1;
+        }
+        .service-card .learn-link {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--color-secondary);
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            transition: var(--transition);
+        }
+        .service-card .learn-link:hover {
+            gap: 10px;
+            color: var(--color-secondary-hover);
+        }
+
+        /* ========== EMERGENCY CTA ========== */
+        .emergency {
+            padding: 60px 0;
+            background: var(--color-primary);
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+        .emergency::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 50%;
+            height: 200%;
+            background: radial-gradient(ellipse at 80% 50%, rgba(212, 120, 60, 0.12) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .emergency-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            position: relative;
+            z-index: 1;
+            flex-wrap: wrap;
+        }
+        .emergency-text h2 {
+            margin-bottom: 8px;
+        }
+        .emergency-text p {
+            opacity: 0.8;
+            font-size: 1.05rem;
+            max-width: 500px;
+            line-height: 1.7;
+        }
+        .emergency-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            flex-shrink: 0;
+        }
+
+        /* ========== WHY CHOOSE ========== */
+        .why-choose {
+            padding: 80px 0;
+            background: var(--color-bg-white);
+        }
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .why-item {
+            text-align: center;
+            padding: 0 8px;
+        }
+        .why-item .icon-wrap {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 16px;
+            background: rgba(212, 120, 60, 0.08);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-secondary);
+        }
+        .why-item h4 {
+            font-size: 1.05rem;
+            margin-bottom: 6px;
+        }
+        .why-item p {
+            font-size: 0.9rem;
+            color: var(--color-text-light);
+            line-height: 1.6;
+            max-width: 260px;
+            margin: 0 auto;
+        }
+
+        /* ========== HOW IT WORKS ========== */
+        .how-it-works {
+            padding: 80px 0;
+            background: var(--color-bg);
+        }
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 40px;
+        }
+        .step {
+            text-align: center;
+        }
+        .step-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: rgba(212, 120, 60, 0.15);
+            line-height: 1;
+            margin-bottom: 8px;
+            letter-spacing: -0.04em;
+        }
+        .step h4 {
+            font-size: 1.1rem;
+            margin-bottom: 4px;
+        }
+        .step p {
+            font-size: 0.9rem;
+            color: var(--color-text-light);
+            line-height: 1.6;
+            max-width: 280px;
+            margin: 0 auto;
+        }
+        .step-divider {
+            display: none;
+        }
+
+        /* ========== GALLERY ========== */
+        .gallery {
+            padding: 80px 0;
+            background: var(--color-bg-white);
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .gallery-item {
+            border-radius: var(--radius);
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            background: #e8e3dc;
+            position: relative;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        .gallery-item:hover img {
+            transform: scale(1.04);
+        }
+        .gallery-item .gallery-label {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 12px 16px;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.6));
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 500;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        .gallery-item:hover .gallery-label {
+            opacity: 1;
+        }
+
+        /* ========== REVIEWS ========== */
+        .reviews {
+            padding: 80px 0;
+            background: var(--color-bg);
+        }
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .review-card {
+            background: var(--color-bg-white);
+            border-radius: var(--radius);
+            padding: 28px 28px 24px;
+            box-shadow: 0 2px 12px var(--color-shadow);
+            border: 1px solid var(--color-border);
+        }
+        .review-card .quote {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: var(--color-text);
+            margin-bottom: 16px;
+            font-style: italic;
+        }
+        .review-card .author {
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        .review-card .location {
+            font-size: 0.85rem;
+            color: var(--color-text-light);
+        }
+
+        /* ========== SERVICE AREAS ========== */
+        .service-areas {
+            padding: 80px 0;
+            background: var(--color-bg-white);
+        }
+        .areas-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            margin-top: 40px;
+            align-items: center;
+        }
+        .areas-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px 24px;
+        }
+        .areas-list li {
+            font-size: 1rem;
+            font-weight: 500;
+            padding: 8px 0;
+            border-bottom: 1px solid var(--color-border);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .areas-list li .check {
+            color: var(--color-secondary);
+            font-weight: 700;
+        }
+        .areas-map {
+            background: #e8e3dc;
+            border-radius: var(--radius);
+            aspect-ratio: 4/3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-text-light);
+            font-weight: 500;
+            position: relative;
+            overflow: hidden;
+            min-height: 200px;
+        }
+        .areas-map .map-placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+        .areas-map .map-placeholder svg {
+            opacity: 0.3;
+        }
+        .areas-cta {
+            margin-top: 24px;
+        }
+
+        /* ========== ABOUT ========== */
+        .about {
+            padding: 80px 0;
+            background: var(--color-bg);
+        }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .about-content p {
+            font-size: 1.05rem;
+            color: var(--color-text-light);
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+        .about-content p:last-child {
+            margin-bottom: 0;
+        }
+        .about-image {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            background: #e8e3dc;
+            box-shadow: 0 16px 48px var(--color-shadow);
+        }
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* ========== FAQ ========== */
+        .faq {
+            padding: 80px 0;
+            background: var(--color-bg-white);
+        }
+        .faq-list {
+            max-width: 780px;
+            margin: 40px auto 0;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .faq-item {
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            background: var(--color-bg-white);
+            transition: var(--transition);
+        }
+        .faq-item:hover {
+            border-color: rgba(212, 120, 60, 0.25);
+        }
+        .faq-question {
+            width: 100%;
+            padding: 18px 24px;
+            background: none;
+            border: none;
+            font-family: var(--font);
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--color-text);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            text-align: left;
+            transition: var(--transition);
+        }
+        .faq-question:hover {
+            color: var(--color-primary);
+        }
+        .faq-question .arrow {
+            flex-shrink: 0;
+            transition: var(--transition);
+            font-size: 0.8rem;
+            color: var(--color-text-light);
+        }
+        .faq-item.open .faq-question .arrow {
+            transform: rotate(180deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: var(--transition);
+            padding: 0 24px;
+        }
+        .faq-item.open .faq-answer {
+            max-height: 400px;
+            padding: 0 24px 20px;
+        }
+        .faq-answer p {
+            font-size: 0.95rem;
+            color: var(--color-text-light);
+            line-height: 1.7;
+        }
+
+        /* ========== CONTACT ========== */
+        .contact {
+            padding: 80px 0;
+            background: var(--color-bg);
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            margin-top: 40px;
+        }
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        .contact-info .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+        .contact-info .info-item .icon-wrap {
+            width: 44px;
+            height: 44px;
+            background: rgba(212, 120, 60, 0.08);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-secondary);
+            flex-shrink: 0;
+        }
+        .contact-info .info-item .label {
+            font-size: 0.85rem;
+            color: var(--color-text-light);
+        }
+        .contact-info .info-item .value {
+            font-weight: 600;
+            font-size: 1.05rem;
+        }
+        .contact-info .info-item .value a {
+            color: var(--color-secondary);
+        }
+        .contact-info .info-item .value a:hover {
+            color: var(--color-secondary-hover);
+        }
+        .contact-info .hours {
+            padding: 16px 20px;
+            background: var(--color-bg-white);
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--color-border);
+        }
+        .contact-info .hours .label {
+            font-weight: 600;
+        }
+        .contact-info .hours .time {
+            color: var(--color-text-light);
+        }
+
+        .contact-form {
+            background: var(--color-bg-white);
+            padding: 36px 32px;
+            border-radius: var(--radius);
+            box-shadow: 0 4px 24px var(--color-shadow);
+            border: 1px solid var(--color-border);
+        }
+        .contact-form .form-group {
+            margin-bottom: 18px;
+        }
+        .contact-form label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+            color: var(--color-text);
+        }
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px 16px;
+            font-family: var(--font);
+            font-size: 0.95rem;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            background: var(--color-bg);
+            transition: var(--transition);
+            color: var(--color-text);
+        }
+        .contact-form input:focus,
+        .contact-form select:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--color-secondary);
+            box-shadow: 0 0 0 4px rgba(212, 120, 60, 0.10);
+            background: #fff;
+        }
+        .contact-form textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        .contact-form .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        /* ========== FOOTER ========== */
+        .footer {
+            background: var(--color-primary);
+            color: rgba(255, 255, 255, 0.8);
+            padding: 48px 0 32px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .footer-brand .logo {
+            color: #fff;
+            margin-bottom: 12px;
+        }
+        .footer-brand .logo span {
+            color: var(--color-secondary);
+        }
+        .footer-brand p {
+            font-size: 0.9rem;
+            line-height: 1.7;
+            max-width: 320px;
+            opacity: 0.7;
+        }
+        .footer-col h4 {
+            color: #fff;
+            font-size: 0.95rem;
+            margin-bottom: 16px;
+        }
+        .footer-col a {
+            display: block;
+            font-size: 0.9rem;
+            padding: 4px 0;
+            opacity: 0.7;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            opacity: 1;
+            color: var(--color-secondary);
+        }
+        .footer-col .contact-line {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+            padding: 4px 0;
+            opacity: 0.7;
+        }
+        .footer-col .contact-line a {
+            padding: 0;
+            opacity: 1;
+            color: var(--color-secondary);
+        }
+        .footer-col .contact-line a:hover {
+            color: var(--color-secondary-hover);
+        }
+        .footer-bottom {
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 0.85rem;
+            opacity: 0.6;
+        }
+        .footer-bottom .legal {
+            display: flex;
+            gap: 24px;
+        }
+        .footer-bottom .legal a {
+            opacity: 0.6;
+            transition: var(--transition);
+        }
+        .footer-bottom .legal a:hover {
+            opacity: 1;
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 1024px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .why-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .reviews-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 36px;
+            }
+            .hero {
+                min-height: auto;
+                padding: 30px 0 50px;
+            }
+            .hero-image {
+                aspect-ratio: 16/10;
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+            .about-image {
+                order: -1;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .areas-grid {
+                grid-template-columns: 1fr;
+            }
+            .areas-map {
+                order: -1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            :root {
+                --header-height: 64px;
+            }
+            .nav {
+                position: fixed;
+                top: var(--header-height);
+                left: 0;
+                right: 0;
+                background: rgba(255, 255, 255, 0.98);
+                backdrop-filter: blur(12px);
+                padding: 20px 24px 32px;
+                flex-direction: column;
+                gap: 16px;
+                align-items: stretch;
+                border-bottom: 1px solid var(--color-border);
+                transform: translateY(-120%);
+                transition: var(--transition);
+                opacity: 0;
+                pointer-events: none;
+                box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+            }
+            .nav.open {
+                transform: translateY(0);
+                opacity: 1;
+                pointer-events: auto;
+            }
+            .nav a {
+                font-size: 1rem;
+                padding: 8px 0;
+            }
+            .nav a::after {
+                display: none;
+            }
+            .nav-phone {
+                font-size: 1.1rem !important;
+                padding: 12px 0;
+                border-top: 1px solid var(--color-border);
+                margin-top: 8px;
+                text-align: center;
+            }
+            .hamburger {
+                display: flex;
+            }
+
+            .trust-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 20px;
+            }
+            .trust-item p {
+                max-width: 100%;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 16px;
+            }
+            .service-card {
+                padding: 20px 16px;
+            }
+
+            .emergency-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+            .emergency-text p {
+                max-width: 100%;
+            }
+            .emergency-actions {
+                justify-content: center;
+            }
+
+            .why-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 20px;
+            }
+            .steps-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            .step p {
+                max-width: 100%;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 12px;
+            }
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+            .areas-list {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .contact-form {
+                padding: 24px 16px;
+            }
+            .contact-form .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            .footer-bottom .legal {
+                justify-content: center;
+            }
+
+            .hero-trust {
+                gap: 12px 20px;
+            }
+            .hero-trust-item {
+                font-size: 0.8rem;
+            }
+            .hero-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .hero-actions .btn {
+                justify-content: center;
+            }
+            .hero-phone {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 16px;
+            }
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+            .gallery-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 8px;
+            }
+            .areas-list {
+                grid-template-columns: 1fr;
+            }
+            .trust-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 16px;
+            }
+            .trust-item .icon-wrap {
+                width: 40px;
+                height: 40px;
+            }
+            .trust-item h4 {
+                font-size: 0.85rem;
+            }
+            .trust-item p {
+                font-size: 0.8rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            .section-title {
+                font-size: 1.6rem;
+            }
+            .section-sub {
+                font-size: 0.95rem;
+            }
+            .contact-form {
+                padding: 20px 12px;
+            }
+            .hero-image .overlay-tag {
+                font-size: 0.7rem;
+                padding: 8px 14px;
+                bottom: 12px;
+                left: 12px;
+            }
+        }
+
+        /* ========== ANIMATIONS ========== */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .fade-up.delay-1 {
+            transition-delay: 0.08s;
+        }
+        .fade-up.delay-2 {
+            transition-delay: 0.16s;
+        }
+        .fade-up.delay-3 {
+            transition-delay: 0.24s;
+        }
+        .fade-up.delay-4 {
+            transition-delay: 0.32s;
+        }
+
+        /* ========== UTILITY ========== */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header" role="banner">
+        <div class="container header-inner">
+            <a href="#" class="logo" aria-label="Summit Air & Heating Home">
+                <span class="logo-icon" aria-hidden="true"></span>
+                Summit<span>Air</span> &amp; Heating
+            </a>
+
+            <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+                <a href="#hero" class="active">Home</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#service-areas">Service Areas</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+                <a href="tel:+16025550187" class="nav-phone">📞 (602) 555-0187</a>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="dot" aria-hidden="true"></span>
+                    Serving Phoenix &amp; surrounding areas
+                </div>
+                <h1>
+                    Reliable HVAC Service<br />
+                    in <span class="highlight">Phoenix, AZ</span>
+                </h1>
+                <p>
+                    Keep your home comfortable year-round with dependable heating and cooling
+                    services from a local HVAC team.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Request Service</a>
+                    <a href="tel:+16025550187" class="btn btn-outline">Call Now</a>
+                    <div class="hero-phone">
+                        <span>or</span>
+                        <a href="tel:+16025550187">(602) 555-0187</a>
+                    </div>
+                </div>
+                <div class="hero-trust">
+                    <span class="hero-trust-item">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        Fast Response
+                    </span>
+                    <span class="hero-trust-item">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        Upfront Pricing
+                    </span>
+                    <span class="hero-trust-item">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                        Residential HVAC
+                    </span>
+                    <span class="hero-trust-item">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                        Available 7 Days
+                    </span>
+                </div>
+            </div>
+            <div class="hero-image fade-up visible">
+                <img
+                src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?w=800&h=600&fit=crop&crop=center&q=80"
+                alt="HVAC technician working on a residential air conditioning unit in Phoenix"
+                loading="eager"
+                width="800"
+                height="600"
+                />
+                <div class="overlay-tag">
+                    <span class="badge-pulse" aria-hidden="true"></span>
+                    Serving Phoenix since 2020
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TRUST STRIP ===== -->
+    <section class="trust-strip" aria-label="Trust indicators">
+        <div class="container trust-grid">
+            <div class="trust-item fade-up delay-1">
+                <div class="icon-wrap">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <h4>Fast Response</h4>
+                <p>Quick help when your heating or cooling system isn't working.</p>
+            </div>
+            <div class="trust-item fade-up delay-2">
+                <div class="icon-wrap">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </div>
+                <h4>Clear Pricing</h4>
+                <p>Straightforward service recommendations without confusing language.</p>
+            </div>
+            <div class="trust-item fade-up delay-3">
+                <div class="icon-wrap">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                </div>
+                <h4>Complete HVAC Service</h4>
+                <p>Repairs, installations, maintenance, and indoor air quality solutions.</p>
+            </div>
+            <div class="trust-item fade-up delay-4">
+                <div class="icon-wrap">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0a1 1 0 01-1-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 01-1 1h-2z"/></svg>
+                </div>
+                <h4>Home Comfort First</h4>
+                <p>Solutions designed around the customer's home and comfort.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="services-header fade-up">
+                <span class="section-label">What We Do</span>
+                <h2 class="section-title">Complete HVAC Services</h2>
+                <p class="section-sub">
+                    Professional heating and cooling solutions for homeowners throughout Phoenix and surrounding areas.
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-up delay-1">
+                    <div class="icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>AC Repair</h3>
+                    <p>Fast troubleshooting for cooling problems, unusual noises, poor airflow, and system failures.</p>
+                    <a href="#contact" class="learn-link">Learn More →</a>
+                </div>
+                <div class="service-card fade-up delay-2">
+                    <div class="icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    </div>
+                    <h3>AC Installation</h3>
+                    <p>Professional installation of modern residential cooling systems.</p>
+                    <a href="#contact" class="learn-link">Learn More →</a>
+                </div>
+                <div class="service-card fade-up delay-3">
+                    <div class="icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                    </div>
+                    <h3>AC Maintenance</h3>
+                    <p>Routine maintenance designed to keep HVAC systems operating efficiently.</p>
+                    <a href="#contact" class="learn-link">Learn More →</a>
+                </div>
+                <div class="service-card fade-up delay-4">
+                    <div class="icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 18v-4"/><path d="M12 10V8"/></svg>
+                    </div>
+                    <h3>Heating Repair</h3>
+                    <p>Diagnosis and repair for residential heating problems.</p>
+                    <a href="#contact" class="learn-link">Learn More →</a>
+                </div>
+                <div class="service-card fade-up delay-1">
+                    <div class="icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <h3>Heating Installation</h3>
+                    <p>New heating system installation for homes that need dependable winter comfort.</p>
+                    <a href="#contact" class="learn-link">Learn More →</a>
+                </div>
+                <div class="service-card fade-up delay-2">
+                    <div class="icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+                    </div>
+                    <h3>Ductwork</h3>
+                    <p>Inspection, repair, and improvement of residential duct systems.</p>
+                    <a href="#contact" class="learn-link">Learn More →</a>
+                </div>
+                <div class="service-card fade-up delay-3">
+                    <div class="icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0-6.88 17.12L12 22l6.88-2.88A10 10 0 0 0 12 2z"/><path d="M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M12 12v4"/></svg>
+                    </div>
+                    <h3>Indoor Air Quality</h3>
+                    <p>Solutions designed to improve the comfort and air quality inside the home.</p>
+                    <a href="#contact" class="learn-link">Learn More →</a>
+                </div>
+                <div class="service-card fade-up delay-4">
+                    <div class="icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M8 4v16"/><path d="M16 4v16"/><line x1="2" y1="8" x2="22" y2="8"/><line x1="2" y1="16" x2="22" y2="16"/></svg>
+                    </div>
+                    <h3>Thermostat Installation</h3>
+                    <p>Modern thermostat installation and replacement.</p>
+                    <a href="#contact" class="learn-link">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EMERGENCY CTA ===== -->
+    <section class="emergency">
+        <div class="container emergency-inner">
+            <div class="emergency-text">
+                <h2>AC Down? Don't Wait.</h2>
+                <p>
+                    When your home becomes uncomfortable, getting help quickly matters.
+                    Contact Summit Air &amp; Heating to request HVAC service.
+                </p>
+            </div>
+            <div class="emergency-actions">
+                <a href="tel:+16025550187" class="btn btn-white">Call Now</a>
+                <a href="#contact" class="btn btn-primary">Request Service</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE ===== -->
+    <section class="why-choose" id="about">
+        <div class="container">
+            <div class="text-center fade-up">
+                <span class="section-label">Why Summit Air</span>
+                <h2 class="section-title">HVAC Service Built Around Your Comfort</h2>
+            </div>
+            <div class="why-grid">
+                <div class="why-item fade-up delay-1">
+                    <div class="icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                    </div>
+                    <h4>Professional Service</h4>
+                    <p>Clear communication and careful workmanship.</p>
+                </div>
+                <div class="why-item fade-up delay-2">
+                    <div class="icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h4>Fast Response</h4>
+                    <p>Get help when your heating or cooling system needs attention.</p>
+                </div>
+                <div class="why-item fade-up delay-3">
+                    <div class="icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h4>Straightforward Recommendations</h4>
+                    <p>Understand what your system needs before making a decision.</p>
+                </div>
+                <div class="why-item fade-up delay-4">
+                    <div class="icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    </div>
+                    <h4>Residential Specialists</h4>
+                    <p>Focused specifically on heating and cooling solutions for homes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="text-center fade-up">
+                <span class="section-label">Simple Process</span>
+                <h2 class="section-title">How It Works</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step fade-up delay-1">
+                    <div class="step-number">01</div>
+                    <h4>Request Service</h4>
+                    <p>Call or submit the service request form.</p>
+                </div>
+                <div class="step fade-up delay-2">
+                    <div class="step-number">02</div>
+                    <h4>Get a Professional Assessment</h4>
+                    <p>Discuss the problem and determine the appropriate solution.</p>
+                </div>
+                <div class="step fade-up delay-3">
+                    <div class="step-number">03</div>
+                    <h4>Get Your Home Comfortable Again</h4>
+                    <p>Complete the repair, maintenance, or installation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="text-center fade-up">
+                <span class="section-label">Our Work</span>
+                <h2 class="section-title">Recent HVAC Work</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-up delay-1">
+                    <img
+                    src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?w=600&h=450&fit=crop&crop=center&q=80"
+                    alt="HVAC technician working on an outdoor AC unit"
+                    loading="lazy"
+                    width="600"
+                    height="450"
+                    />
+                    <div class="gallery-label">AC Installation</div>
+                </div>
+                <div class="gallery-item fade-up delay-2">
+                    <img
+                    src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&h=450&fit=crop&crop=center&q=80"
+                    alt="HVAC technician inspecting a residential indoor system"
+                    loading="lazy"
+                    width="600"
+                    height="450"
+                    />
+                    <div class="gallery-label">HVAC Maintenance</div>
+                </div>
+                <div class="gallery-item fade-up delay-3">
+                    <img
+                    src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=450&fit=crop&crop=center&q=80"
+                    alt="Modern thermostat installation in a home"
+                    loading="lazy"
+                    width="600"
+                    height="450"
+                    />
+                    <div class="gallery-label">Thermostat Installation</div>
+                </div>
+                <div class="gallery-item fade-up delay-1">
+                    <img
+                    src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&h=450&fit=crop&crop=center&q=80"
+                    alt="Residential ductwork inspection"
+                    loading="lazy"
+                    width="600"
+                    height="450"
+                    />
+                    <div class="gallery-label">Ductwork Service</div>
+                </div>
+                <div class="gallery-item fade-up delay-2">
+                    <img
+                    src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=450&fit=crop&crop=center&q=80"
+                    alt="Comfortable modern home interior with HVAC system"
+                    loading="lazy"
+                    width="600"
+                    height="450"
+                    />
+                    <div class="gallery-label">Home Comfort Solutions</div>
+                </div>
+                <div class="gallery-item fade-up delay-3">
+                    <img
+                    src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?w=600&h=450&fit=crop&crop=center&q=80"
+                    alt="Residential AC unit installation"
+                    loading="lazy"
+                    width="600"
+                    height="450"
+                    />
+                    <div class="gallery-label">AC Unit Installation</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="text-center fade-up">
+                <span class="section-label">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card fade-up delay-1">
+                    <p class="quote">“Professional, straightforward, and easy to work with.”</p>
+                    <div class="author">Michael R.</div>
+                    <div class="location">Phoenix, AZ</div>
+                </div>
+                <div class="review-card fade-up delay-2">
+                    <p class="quote">“Great communication from the initial service request through the work.”</p>
+                    <div class="author">Sarah T.</div>
+                    <div class="location">Phoenix, AZ</div>
+                </div>
+                <div class="review-card fade-up delay-3">
+                    <p class="quote">“The whole process was simple and professional.”</p>
+                    <div class="author">Daniel K.</div>
+                    <div class="location">Phoenix, AZ</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICE AREAS ===== -->
+    <section class="service-areas" id="service-areas">
+        <div class="container">
+            <div class="text-center fade-up">
+                <span class="section-label">Coverage</span>
+                <h2 class="section-title">Serving Phoenix &amp; Surrounding Areas</h2>
+            </div>
+            <div class="areas-grid">
+                <div>
+                    <ul class="areas-list">
+                        <li><span class="check">✓</span> Phoenix</li>
+                        <li><span class="check">✓</span> Scottsdale</li>
+                        <li><span class="check">✓</span> Tempe</li>
+                        <li><span class="check">✓</span> Glendale</li>
+                        <li><span class="check">✓</span> Mesa</li>
+                        <li><span class="check">✓</span> Chandler</li>
+                        <li><span class="check">✓</span> Peoria</li>
+                    </ul>
+                    <div class="areas-cta">
+                        <a href="#contact" class="btn btn-primary">Check Service Availability</a>
+                    </div>
+                </div>
+                <div class="areas-map">
+                    <div class="map-placeholder">
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                        <span>Phoenix Metro Area</span>
+                        <span style="font-size:0.8rem;opacity:0.6;">Service map placeholder</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT (expanded) ===== -->
+    <section class="about" id="about-section">
+        <div class="container about-grid">
+            <div class="about-content fade-up">
+                <span class="section-label">About Us</span>
+                <h2 class="section-title">Comfort You Can Count On</h2>
+                <p>
+                    Summit Air &amp; Heating is a residential HVAC company based in Phoenix, Arizona.
+                    We focus on providing reliable heating and cooling services for homeowners
+                    throughout the Valley.
+                </p>
+                <p>
+                    From AC repairs and installations to heating maintenance and indoor air quality
+                    solutions, our approach is built around clear communication, professional
+                    workmanship, and a commitment to making your home comfortable.
+                </p>
+                <p>
+                    We serve Phoenix and the surrounding areas with straightforward service
+                    recommendations and fast response times.
+                </p>
+            </div>
+            <div class="about-image fade-up delay-2">
+                <img
+                src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&h=600&fit=crop&crop=center&q=80"
+                alt="Comfortable home interior in Phoenix"
+                loading="lazy"
+                width="800"
+                height="600"
+                />
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="text-center fade-up">
+                <span class="section-label">FAQ</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item open">
+                    <button class="faq-question" aria-expanded="true">
+                        What HVAC services do you provide?
+                        <span class="arrow">▾</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We provide AC repair, AC installation, AC maintenance, heating repair, heating installation, ductwork services, indoor air quality solutions, and thermostat installation for residential homes in Phoenix and surrounding areas.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Do you provide emergency HVAC service?
+                        <span class="arrow">▾</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, customers can contact us to request urgent service when your heating or cooling system needs immediate attention.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Do you service both AC and heating systems?
+                        <span class="arrow">▾</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we provide comprehensive service for both air conditioning and heating systems.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Can you replace an old AC system?
+                        <span class="arrow">▾</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, customers can request an assessment to determine whether repair or replacement makes sense for their home and system.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        What areas do you serve?
+                        <span class="arrow">▾</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We serve Phoenix, Scottsdale, Tempe, Glendale, Mesa, Chandler, Peoria, and surrounding areas.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        How can I request service?
+                        <span class="arrow">▾</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You can call us at <a href="tel:+16025550187" style="color:var(--color-secondary);font-weight:600;">(602) 555-0187</a> or submit the online service request form on this page.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="text-center fade-up">
+                <span class="section-label">Get In Touch</span>
+                <h2 class="section-title">Request HVAC Service</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info fade-up">
+                    <div class="info-item">
+                        <div class="icon-wrap">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <div class="label">Phone</div>
+                            <div class="value"><a href="tel:+16025550187">(602) 555-0187</a></div>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon-wrap">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <div class="label">Location</div>
+                            <div class="value">Phoenix, AZ</div>
+                        </div>
+                    </div>
+                    <div class="hours">
+                        <div class="label">Business Hours</div>
+                        <div class="time">Monday–Sunday: 8:00 AM–8:00 PM</div>
+                    </div>
+                </div>
+
+                <form class="contact-form fade-up delay-2" id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(602) 555-0000" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" />
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Address</label>
+                        <input type="text" id="address" name="address" placeholder="Your street address" />
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service" name="service">
+                                <option value="AC Repair">AC Repair</option>
+                                <option value="AC Installation">AC Installation</option>
+                                <option value="AC Maintenance">AC Maintenance</option>
+                                <option value="Heating Repair">Heating Repair</option>
+                                <option value="Heating Installation">Heating Installation</option>
+                                <option value="Ductwork">Ductwork</option>
+                                <option value="Indoor Air Quality">Indoor Air Quality</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date" name="date" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Tell us about your HVAC needs…"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Request Service</button>
+                    <p style="font-size:0.8rem;color:var(--color-text-muted);margin-top:12px;text-align:center;">
+                        This is a demo form. No data will be stored.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon" aria-hidden="true"></span>
+                        Summit<span>Air</span> &amp; Heating
+                    </div>
+                    <p>Residential HVAC services in Phoenix, Arizona.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="#hero">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#about-section">About</a>
+                    <a href="#service-areas">Service Areas</a>
+                    <a href="#reviews">Reviews</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="#services">AC Repair</a>
+                    <a href="#services">AC Installation</a>
+                    <a href="#services">Heating Repair</a>
+                    <a href="#services">Ductwork</a>
+                    <a href="#services">Indoor Air Quality</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <div class="contact-line">
+                        📞 <a href="tel:+16025550187">(602) 555-0187</a>
+                    </div>
+                    <div class="contact-line">📍 Phoenix, AZ</div>
+                    <div class="contact-line" style="opacity:0.5;font-size:0.85rem;">Mon–Sun: 8 AM – 8 PM</div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Summit Air &amp; Heating. Demo portfolio website.</span>
+                <div class="legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        (function() {
+            'use strict';
+
+            // — Hamburger toggle
+            const hamburger = document.getElementById('hamburger');
+            const nav = document.getElementById('nav');
+            const header = document.getElementById('header');
+
+            function toggleMenu() {
+                const open = nav.classList.toggle('open');
+                hamburger.classList.toggle('active');
+                hamburger.setAttribute('aria-expanded', open);
+                document.body.style.overflow = open ? 'hidden' : '';
+            }
+
+            hamburger.addEventListener('click', toggleMenu);
+
+            // Close menu on link click (mobile)
+            nav.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (nav.classList.contains('open')) {
+                        toggleMenu();
+                    }
+                });
+            });
+
+            // — Header scroll shadow
+            let lastScroll = 0;
+            window.addEventListener('scroll', () => {
+                const y = window.scrollY;
+                header.classList.toggle('scrolled', y > 20);
+                lastScroll = y;
+            });
+
+            // — FAQ accordion
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const btn = item.querySelector('.faq-question');
+                btn.addEventListener('click', () => {
+                    const isOpen = item.classList.contains('open');
+                    // Close all
+                    faqItems.forEach(i => {
+                        i.classList.remove('open');
+                        i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                    });
+                    if (!isOpen) {
+                        item.classList.add('open');
+                        btn.setAttribute('aria-expanded', 'true');
+                    }
+                });
+            });
+
+            // — Active nav link on scroll
+            const sections = document.querySelectorAll('section[id], header[id]');
+            const navLinks = nav.querySelectorAll('a:not(.nav-phone)');
+
+            function updateActiveLink() {
+                let current = '';
+                const scrollPos = window.scrollY + 120;
+                sections.forEach(section => {
+                    const top = section.offsetTop;
+                    const height = section.offsetHeight;
+                    if (scrollPos >= top && scrollPos < top + height) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === '#' + current) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+            window.addEventListener('scroll', updateActiveLink);
+            window.addEventListener('load', updateActiveLink);
+
+            // — Fade-up on scroll (Intersection Observer)
+            const fadeEls = document.querySelectorAll('.fade-up');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -20px 0px' });
+            fadeEls.forEach(el => observer.observe(el));
+
+            // — Contact form demo handler
+            const form = document.getElementById('contactForm');
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                // Simple validation check
+                const name = document.getElementById('name').value.trim();
+                const phone = document.getElementById('phone').value.trim();
+                if (!name || !phone) {
+                    alert('Please fill in your name and phone number.');
+                    return;
+                }
+                alert('Thank you for your service request! This is a demo submission. In a real website, this would be sent to the company.');
+                form.reset();
+            });
+
+            // — Smooth scroll for all anchor links (progressive enhancement)
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    const target = document.querySelector(targetId);
+                    if (target) {
+                        e.preventDefault();
+                        const top = target.offsetTop - 80;
+                        window.scrollTo({ top, behavior: 'smooth' });
+                    }
+                });
+            });
+
+            // — Set default date in form to tomorrow
+            const dateInput = document.getElementById('date');
+            if (dateInput) {
+                const tomorrow = new Date();
+                tomorrow.setDate(tomorrow.getDate() + 1);
+                dateInput.value = tomorrow.toISOString().split('T')[0];
+            }
+
+        })();
+    </script>
+
+</body>
+</html>
